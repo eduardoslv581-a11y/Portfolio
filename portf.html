@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="h-full">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio Digital</title>
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <!-- Ícones -->
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+    <!-- Fonte -->
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="h-full bg-[#0f1117]">
+
+    <div class="w-full min-h-screen overflow-auto">
+
+        <!-- HERO -->
+        <section
+            class="min-h-[70vh] flex flex-col items-center justify-center text-center px-6 py-20 relative overflow-hidden">
+
+            <!-- Fundo -->
+            <div class="absolute inset-0 bg-gradient-to-br from-[#1a1f35] via-[#0f1117] to-[#0d1a2d]"></div>
+
+            <div class="absolute top-20 left-10 w-72 h-72 bg-[#6366f1] rounded-full opacity-10 blur-3xl"></div>
+
+            <div class="absolute bottom-10 right-10 w-96 h-96 bg-[#8b5cf6] rounded-full opacity-[0.08] blur-3xl"></div>
+
+            <!-- Conteúdo -->
+            <div class="relative z-10 max-w-2xl">
+
+                <!-- Foto -->
+                <div class="mb-8 flex justify-center">
+
+                    <img src="ft.jpeg" alt="Foto"
+                        class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-4 border-[#6366f1] shadow-2xl" />
+
+                </div>
+
+                <p class="text-[#6366f1] text-sm font-medium tracking-widest uppercase mb-4">
+                    Portfólio
+                </p>
+
+                <h1 class="text-4xl md:text-6xl font-bold text-[#f1f5f9] mb-4">
+                    Welinton Eduardo Pereira da Silva
+                </h1>
+
+                <p class="text-xl md:text-2xl text-[#94a3b8] font-light mb-6">
+                    Estudante de Desenvolvimento de Software
+                </p>
+
+                <!-- Tecnologias -->
+                <div class="flex flex-wrap justify-center gap-3 mt-8">
+
+                    <span class="bg-[#1e293b] px-4 py-2 rounded-xl text-sm text-[#94a3b8]">
+                        HTML
+                    </span>
+
+                    <span class="bg-[#1e293b] px-4 py-2 rounded-xl text-sm text-[#94a3b8]">
+                        CSS
+                    </span>
+
+                    <span class="bg-[#1e293b] px-4 py-2 rounded-xl text-sm text-[#94a3b8]">
+                        Administração
+                    </span>
+
+                </div>
+
+                <!-- Botões -->
+                <div class="flex justify-center gap-4 mt-10">
+
+                    <a href="https://github.com/eduardoslv581-a11y" target="_blank"
+                        class="bg-[#6366f1] hover:bg-[#4f46e5] transition px-6 py-3 rounded-xl text-white font-medium">
+                        GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/eduardo-silva-6a51b43b5" target="_blank"
+                        class="border border-[#6366f1] hover:bg-[#6366f1] transition px-6 py-3 rounded-xl text-white font-medium">
+                        LinkedIn
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section class="px-6 py-20 max-w-3xl mx-auto">
+
+            <h2 class="text-2xl font-semibold text-[#f1f5f9] mb-6 flex items-center gap-3">
+
+                <i data-lucide="user" class="w-5 h-5 text-[#6366f1]"></i>
+
+                Sobre Mim
+            </h2>
+
+            <p class="text-[#94a3b8] leading-relaxed text-base mb-6 indent-8">
+                Atualmente curso DSM (Desenvolvimento de Software
+                Multiplataforma) na Fatec de Marília e também
+                Análise e Desenvolvimento de Sistemas na Unimar.
+            </p>
+
+            <p class="text-[#94a3b8] leading-relaxed text-base indent-8">
+                No meu tempo livre gosto de estudar,
+                ler, acompanhar futebol e aprender
+                novas tecnologias.
+            </p>
+
+        </section>
+
+        <!-- PROJETOS -->
+        <section class="px-6 py-20 max-w-5xl mx-auto">
+
+            <h2 class="text-2xl font-semibold text-[#f1f5f9] mb-10 flex items-center gap-3">
+
+                <i data-lucide="layers" class="w-5 h-5 text-[#6366f1]"></i>
+
+                Projetos
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Projeto 1 -->
+                <a href="https://eduardoslv581-a11y.github.io/ConnectDSM-Front/pages/leadpage.html" target="_blank"
+                    class="block hover:scale-[1.02] transition">
+
+                    <div class="project-card fade-in bg-[#1a1f35] border border-[#2a3050] rounded-2xl p-6">
+
+                        <div class="w-10 h-10 bg-[#6366f1]/20 rounded-xl flex items-center justify-center mb-4">
+
+                            <i data-lucide="sparkles" class="w-5 h-5 text-[#6366f1]"></i>
+
+                        </div>
+
+                        <h3 class="text-lg font-semibold text-[#f1f5f9] mb-2">
+                            Projeto 1
+                        </h3>
+
+                        <p class="text-[#64748b] text-sm">
+                            Pi (Projeto Integrador)
+                        </p>
+
+                    </div>
+
+                </a>
+
+                <!-- Projeto 2 -->
+                <a href="https://github.com/eduardoslv581-a11y/Site-receita/blob/6cbe27d3d1095eb028054a7894335a22146ea194/principal.html"
+                    target="_blank" class="block hover:scale-[1.02] transition">
+
+                    <div class="project-card fade-in bg-[#1a1f35] border border-[#2a3050] rounded-2xl p-6">
+
+                        <div class="w-10 h-10 bg-[#8b5cf6]/20 rounded-xl flex items-center justify-center mb-4">
+
+                            <i data-lucide="code" class="w-5 h-5 text-[#8b5cf6]"></i>
+
+                        </div>
+
+                        <h3 class="text-lg font-semibold text-[#f1f5f9] mb-2">
+                            Projeto 2
+                        </h3>
+
+                        <p class="text-[#64748b] text-sm">
+                            Site de receitas!
+                        </p>
+
+                    </div>
+
+                </a>
+
+                <!-- Projeto 3 -->
+                <a href="https://github.com/eduardoslv581-a11y/Glamour-Studio/blob/b62ce594da1676adef2f9e783c1f6cdeffc82ec4/maker.html"
+                    target="_blank" class="block hover:scale-[1.02] transition">
+
+                    <div class="project-card fade-in bg-[#1a1f35] border border-[#2a3050] rounded-2xl p-6">
+
+                        <div class="w-10 h-10 bg-[#ec4899]/20 rounded-xl flex items-center justify-center mb-4">
+
+                            <i data-lucide="palette" class="w-5 h-5 text-[#ec4899]"></i>
+
+                        </div>
+
+                        <h3 class="text-lg font-semibold text-[#f1f5f9] mb-2">
+                            Projeto 3
+                        </h3>
+
+                        <p class="text-[#64748b] text-sm">
+                            Glamour Studio
+                        </p>
+
+                    </div>
+
+                </a>
+
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section class="px-6 py-20 max-w-3xl mx-auto">
+
+            <h2 class="text-2xl font-semibold text-[#f1f5f9] mb-8 flex items-center gap-3">
+
+                <i data-lucide="mail" class="w-5 h-5 text-[#6366f1]"></i>
+
+                Contato
+            </h2>
+
+            <div class="space-y-4">
+
+                <div class="flex items-center gap-4 text-[#94a3b8]">
+
+                    <i data-lucide="at-sign" class="w-4 h-4 text-[#6366f1]"></i>
+
+                    <span>
+                        eduardoslv581@gmail.com
+                    </span>
+
+                </div>
+
+                <div class="flex items-center gap-4 text-[#94a3b8]">
+
+                    <i data-lucide="phone" class="w-4 h-4 text-[#6366f1]"></i>
+
+                    <span>
+                        (14) 99868-4103
+                    </span>
+
+                </div>
+
+                <div class="flex items-center gap-4 text-[#94a3b8]">
+
+                    <i data-lucide="map-pin" class="w-4 h-4 text-[#6366f1]"></i>
+
+                    <span>
+                        Marília - SP, Brasil
+                    </span>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="text-center py-8 text-[#475569] text-xs border-t border-[#1e2540]">
+            © 2026 - Desenvolvido por Eduardo Silva
+        </footer>
+
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>
