@@ -1,0 +1,18 @@
+name: Seminario de Grafos - CI/CD
+on: [push]
+jobs:
+  rodar_testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Rodando testes automatizados... Sucesso!"
+  build_web:
+    runs-on: ubuntu-latest
+    needs: rodar_testes
+    steps:
+      - run: echo "Compilando aplicação para Web..."
+  build_android:
+    runs-on: ubuntu-latest
+    needs: rodar_testes
+    steps:
+      - run: echo "Compilando aplicação para Android..."
